@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Cricket Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🏏 Super Strikers Cricket Club</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="players.html">Players</a>
+            <a href="matches.html">Matches</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Contact Information -->
+    <section class="card">
+        <h2>Contact Us</h2>
+
+        <p><strong>Club Name:</strong> Super Strikers Cricket Club</p>
+        <p><strong>Coach:</strong> Mr. SANJAI KRISHNA</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <p><strong>Email:</strong> superstrikers@gmail.com</p>
+        <p><strong>Address:</strong> Cricket Stadium Road, Chennai, Tamil Nadu</p>
+        <p><strong>Practice Time:</strong> Monday - Saturday (6:00 AM - 8:00 AM)</p>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="card">
+        <h2>Join Our Club</h2>
+
+        <form onsubmit="return submitForm()">
+
+            <label>Name</label><br>
+            <input type="text" placeholder="Enter your name" required><br><br>
+
+            <label>Email</label><br>
+            <input type="email" placeholder="Enter your email" required><br><br>
+
+            <label>Phone</label><br>
+            <input type="tel" placeholder="Enter your phone number" required><br><br>
+
+            <label>Message</label><br>
+            <textarea rows="5" placeholder="Write your message"></textarea><br><br>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+    </section>
+
+    <!-- Google Map -->
+    <section class="card">
+        <h2>Our Location</h2>
+
+        <iframe
+            src="https://www.google.com/maps?q=Chennai&output=embed"
+            width="100%"
+            height="300"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Super Strikers Cricket Club. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
